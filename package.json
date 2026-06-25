@@ -1,0 +1,17 @@
+{
+  "name": "mini-it1",
+  "version": "1.0.0",
+  "homepage": "https://crxlouis.github.io/server",
+  "description": "",
+  "main": "app.js",
+ "scripts": {
+  "deploy": "gh-pages -d ."
+},
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "gh-pages": "^6.3.0"
+  }
+}
